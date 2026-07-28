@@ -1,0 +1,89 @@
+body {
+  background-color: #393E46;
+  font-family: 'Indie Flower', cursive;
+  text-align: center;
+  margin: 0;
+  padding-top: 50px;
+}
+
+h1 {
+  font-size: 8rem;
+  color: #4ECC9D;
+  margin: 20px 0;
+  text-shadow: 5px 0 #232931;
+}
+
+p {
+  font-size: 2.5rem;
+  color: #4ECC9D;
+  text-shadow: 2px 0 #232931;
+}
+
+.container {
+  width: 70%;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+}
+
+.dice {
+  text-align: center;
+}
+
+/* Pure CSS Dice Styling */
+.die {
+  width: 150px;
+  height: 150px;
+  background-color: #f44336;
+  border-radius: 20px;
+  margin: 20px auto;
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  padding: 15px;
+  box-sizing: border-box;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.dot {
+  background-color: #ffeb3b;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  align-self: center;
+  justify-self: center;
+  display: none;
+}
+
+/* Dice configurations using CSS grid areas */
+.die-1 .dot-5 { display: block; grid-area: 2 / 2 / 3 / 3; }
+
+.die-2 .dot-1 { display: block; grid-area: 1 / 3 / 2 / 4; }
+.die-2 .dot-9 { display: block; grid-area: 3 / 1 / 4 / 2; }
+
+.die-3 .dot-1 { display: block; grid-area: 1 / 3 / 2 / 4; }
+.die-3 .dot-5 { display: block; grid-area: 2 / 2 / 3 / 3; }
+.die-3 .dot-9 { display: block; grid-area: 3 / 1 / 4 / 2; }
+
+.die-4 .dot-1 { display: block; grid-area: 1 / 3 / 2 / 4; }
+.die-4 .dot-3 { display: block; grid-area: 1 / 1 / 2 / 2; }
+.die-4 .dot-7 { display: block; grid-area: 3 / 3 / 4 / 4; }
+.die-4 .dot-9 { display: block; grid-area: 3 / 1 / 4 / 2; }
+
+.die-5 .dot-1 { display: block; grid-area: 1 / 3 / 2 / 4; }
+.die-5 .dot-3 { display: block; grid-area: 1 / 1 / 2 / 2; }
+.die-5 .dot-5 { display: block; grid-area: 2 / 2 / 3 / 3; }
+.die-5 .dot-7 { display: block; grid-area: 3 / 3 / 4 / 4; }
+.die-5 .dot-9 { display: block; grid-area: 3 / 1 / 4 / 2; }
+
+.die-6 .dot-1 { display: block; grid-area: 1 / 3 / 2 / 4; }
+.die-6 .dot-3 { display: block; grid-area: 1 / 1 / 2 / 2; }
+.die-6 .dot-4 { display: block; grid-area: 2 / 3 / 3 / 4; }
+.die-6 .dot-6 { display: block; grid-area: 2 / 1 / 3 / 2; }
+.die-6 .dot-7 { display: block; grid-area: 3 / 3 / 4 / 4; }
+.die-6 .dot-9 { display: block; grid-area: 3 / 1 / 4 / 2; }
+
+footer {
+  margin-top: 80px;
+  color: #4ECC9D;
+  font-size: 1.2rem;
+}
